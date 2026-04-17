@@ -1,0 +1,7 @@
+{
+  "name": "ELMOS HOTEL",
+  "description": "A sophisticated, multi-language fitness and spa management system for ELMOS HOTEL in Addis Ababa, featuring an AI-powered concierge and an advanced administrative dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
